@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Loop",
+    "slug": "loop-finance-tracker",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "loopfinance",
+    "ios": { "bundleIdentifier": "com.napsterad.financetracker" },
+    "android": { "package": "com.napsterad.financetracker" },
+    "web": { "bundler": "metro", "favicon": "./assets/wallet.png" }
+  }
+}

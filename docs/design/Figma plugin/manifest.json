@@ -1,0 +1,9 @@
+{
+  "name": "Loop • Finance Tracker",
+  "id": "1627354765619804731",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {"allowedDomains": ["none"]}
+}

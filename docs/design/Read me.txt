@@ -1,0 +1,18 @@
+Loop  /  Finance Tracker
+
+For a quick walkthrough, open Loop.html in a browser and press Get started. Use the selector below the phone or the arrow keys to explore any screen. The links show example flows with sample data. Buttons simulate decisions without recording financial data or scheduling device alerts.
+
+Figma
+Import Loop.fig in the Figma file browser. Open the Welcome frame and press Present. All 12 frames are 402 × 874. The prototype uses transparent, locked layers named “Open · …” for click targets. Unlock one in Layers to change its size or interaction.
+
+Alternative for Figma Desktop
+The included local plugin recreates the same design in a new page of a design file. Open an editable Figma Design file, and choose Plugins → Development → Import plugin from manifest. Pick Figma plugin/manifest.json and run Loop • Finance Tracker from Development. Choose one import method to avoid duplicate screens.
+
+The display font is DynaPuff Bold and the interface uses Inter. Both are available through Google Fonts. The plugin falls back to Inter Bold if DynaPuff is unavailable. The two 3D illustrations are embedded PNG assets. Icons use Lucide and custom vectors.
+
+Example paths
+Home → Netflix → Set reminder → Back to home
+Home → Autopay → Mandates
+Home → See all → Netflix
+Home → 2 items → Merge as one
+Activity → + → Save expense
